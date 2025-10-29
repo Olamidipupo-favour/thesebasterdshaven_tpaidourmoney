@@ -84,7 +84,13 @@ export function LiveDropsTopbar() {
   }
 
   return (
-    <section id="live-drops-top" className="w-full bg-[#0a1f1a] rounded-2xl px-3 py-2 shadow-2xl">
+    // <section id="live-drops-top" className="w-full bg-[#0a1f1a] rounded-2xl px-3 py-2 shadow-2xl">
+    <section
+      id="live-drops-top"
+      className="relative w-full overflow-x-hidden bg-[#0a1f1a] rounded-2xl px-3 py-2 shadow-2xl max-w-screen"
+      style={{ maxWidth: "96vw" }}
+    >
+
       <div className="flex items-stretch gap-3">
         {/* Left label: LIVE DROPS (like AO VIVO) */}
         <div className="relative flex-shrink-0 min-w-[96px] pl-3 pr-4 py-1.5 flex items-center">
